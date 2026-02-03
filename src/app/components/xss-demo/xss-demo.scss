@@ -1,0 +1,120 @@
+:host {
+  display: block;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px;
+}
+
+h2 {
+  color: #3b3939f4;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  display: inline-block;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  margin-bottom: 24px;
+  padding: 16px;
+  font-size: 15px;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #333;
+  background: #ffffff;
+  border: 2px solid rgba(65, 105, 225, 0.3);
+  border-radius: 8px;
+  resize: vertical;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  &::placeholder {
+    color: #999;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: #4169e1;
+    box-shadow: 0 4px 16px rgba(65, 105, 225, 0.3);
+    transform: translateY(-2px);
+  }
+}
+
+button{
+  margin-top:5rem;
+  margin-bottom: 5px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #ff8c00 0%, #ff6500 100%);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 140, 0, 0.4);
+  display: block;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 140, 0, 0.6);
+    background: linear-gradient(135deg, #ffa500 0%, #ff7a1a 100%);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(255, 140, 0, 0.5);
+  }
+
+  &:focus {
+    outline: 3px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+  }
+}
+
+
+
+div {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 10px 20px;
+  border-radius: 8px;
+  min-height: 60px;
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  word-wrap: break-word;
+  transition: all 0.3s ease;
+  
+  &:empty::before {
+    content: 'Output will appear here...';
+    color: #999;
+    font-style: italic;
+  }
+
+  // Add left border accent for different sections
+  &:nth-of-type(1) {
+    border-left: 4px solid #dc3545;
+  }
+
+  &:nth-of-type(2) {
+    border-left: 4px solid #28a745;
+  }
+
+  &:nth-of-type(3) {
+    border-left: 4px solid #ff8c00;
+  }
+}

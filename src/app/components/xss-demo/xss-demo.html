@@ -1,0 +1,20 @@
+<h2>XSS Demonstration</h2>
+
+<textarea
+  name="text"
+  placeholder="Enter here"
+  (input)="htmlInput.set($any($event.target).value)"
+></textarea>
+
+<h3>❌Unsafe Rendering</h3>
+<div [innerHTML]="htmlInput()"></div>  <!-- Direct innerHTML usage -->
+
+<h3>✅Safe Rendering</h3>
+<div>{{ htmlInput() }}</div>   <!-- Angular sanitizes automatically -->
+
+<button (click)="renderWithBypass()">
+  Render using DOMSanitizer (Dangerous)
+</button>
+
+<h3>⚠️ Dangerous: DOMSanitizer bypass</h3>
+<div [innerHTML]="dangerousHtml()"></div>
